@@ -15,3 +15,8 @@ local.*
 .pem
 .gpg
 .cache-main
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
